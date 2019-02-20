@@ -3,6 +3,7 @@ Instalando Markdown Server para distribuição de arquivos .md no lado servidor.
 ```console
 $ git clone https://github.com/fabriciojf/markdown-server
 $ cd markdown-server
+$ apt-get install virtualenv
 $ virtualenv .venv
 $ source .venv/bin/activate
 (.venv)
